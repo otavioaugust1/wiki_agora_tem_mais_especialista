@@ -1,0 +1,51 @@
+title: "Meu Site"
+description: "Documentação completa do projeto"
+theme: just-the-docs
+
+# URL base do site (para produção)
+url: "https://seu-site.com"
+
+# Diretórios
+source: .
+destination: ./_site
+plugins_dir: ./_plugins
+layouts_dir: ./_layouts
+includes_dir: ./_includes
+collections_dir: ./_collections
+data_dir: ./_data
+
+# Configurações do Just the Docs
+just_the_docs:
+  # Navegação
+  nav_fold: true
+  nav_sort: case_sensitive
+  
+  # Cores (opcional)
+  color_scheme: light
+  
+  # Busca
+  search_enabled: true
+  search_preview: true
+  
+  # Links auxiliares
+  aux_links:
+    "Repositório no GitHub":
+      - "//github.com/seu-usuario/seu-repositorio"
+  
+  # Link do logo (opcional)
+  # heading_anchors: true
+
+# Plugins
+plugins:
+  - jekyll-seo-tag
+
+# Exclude arquivos desnecessários
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor/bundle/
+  - vendor/cache/
+  - vendor/gems/
+  - vendor/ruby/
+  - README.md
