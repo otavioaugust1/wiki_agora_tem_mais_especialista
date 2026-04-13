@@ -1,15 +1,18 @@
 ---
-title: Home
+title: Documentação
 layout: default
-nav_order: 1
+nav_order: 2
+has_children: true
+permalink: /docs/
 ---
 
-# 📘 Minha Documentação
+# Documentação
 
-Bem-vindo à documentação oficial do projeto.
+Nesta seção você encontra todos os guias técnicos e tutoriais do programa.
 
-## O que você encontra aqui
-- Introdução geral
-- Instalação
-- Arquitetura
-- API
+Selecione um tópico no menu lateral ou escolha uma das seções abaixo:
+
+- [Introdução](introducao) — O que é o programa e como funciona
+- [Instalação](instalacao) — Como instalar e configurar o ambiente
+- [Configuração](configuracao) — Personalização e parâmetros avançados
+- [FAQ](faq) — Perguntas frequentes

@@ -1,45 +1,42 @@
-title: "Meu Site"
-description: "Documentação completa do projeto"
+title: "Agora Tem Mais Especialista"
+description: "Manual do Programa Agora Tem Mais Especialista"
 theme: just-the-docs
 
-# URL base do site (para produção)
-url: "https://seu-site.com"
-
-# Diretórios
-source: .
-destination: ./_site
-plugins_dir: ./_plugins
-layouts_dir: ./_layouts
-includes_dir: ./_includes
-collections_dir: ./_collections
-data_dir: ./_data
+# URL base do site (GitHub Pages)
+url: "https://otavioaugust1.github.io"
+baseurl: "/wiki_agora_tem_mais_especialista"
 
 # Configurações do Just the Docs
 just_the_docs:
   # Navegação
   nav_fold: true
-  nav_sort: case_sensitive
-  
-  # Cores (opcional)
+  nav_sort: case_insensitive
+
+  # Cores
   color_scheme: light
-  
+
   # Busca
   search_enabled: true
-  search_preview: true
-  
+  search_tokenizer_separator: /[\s\-/]+/
+
   # Links auxiliares
   aux_links:
-    "Repositório no GitHub":
-      - "//github.com/seu-usuario/seu-repositorio"
-  
-  # Link do logo (opcional)
-  # heading_anchors: true
+    "Ver no GitHub":
+      - "//github.com/otavioaugust1/wiki_agora_tem_mais_especialista"
+
+  aux_links_new_tab: true
+
+  # Rodapé
+  footer_content: "Manual do Programa Agora Tem Mais Especialista."
+
+  # Âncoras nos títulos
+  heading_anchors: true
 
 # Plugins
 plugins:
   - jekyll-seo-tag
 
-# Exclude arquivos desnecessários
+# Excluir arquivos do build
 exclude:
   - Gemfile
   - Gemfile.lock
